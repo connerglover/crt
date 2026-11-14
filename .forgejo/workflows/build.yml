@@ -64,7 +64,7 @@ jobs:
         run: ./appimagetool --appimage-extract-and-run crt.AppDir crt-linux.AppImage
 
       - name: Upload build artifact
-        uses: actions/upload-artifact@v7
+        uses: https://code.forgejo.org/forgejo/upload-artifact@v5 # GitHub's v4+ refuses non-github.com servers
         with:
           name: crt-linux
           path: src/crt-linux.AppImage
